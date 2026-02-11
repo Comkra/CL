@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#080c15">
+  <title>OGame: Idle Colony</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Phone Frame (visible on desktop only) -->
+  <div class="phone-frame">
+    <div id="app">
+
+      <!-- Status Bar Mock -->
+      <div class="status-bar" id="status-bar"></div>
+
+      <!-- Resource Bar -->
+      <div class="resource-bar" id="resource-bar"></div>
+
+      <!-- Energy Warning Banner -->
+      <div class="energy-warning" id="energy-warning"></div>
+
+      <!-- Screen Content (animated transitions) -->
+      <div class="screen-container" id="screen-container"></div>
+
+      <!-- Bottom Navigation -->
+      <div class="bottom-nav" id="bottom-nav"></div>
+
+      <!-- Bottom Sheet Overlay (Building Detail) -->
+      <div class="sheet-overlay" id="sheet-overlay">
+        <div class="sheet-backdrop"></div>
+        <div class="sheet-panel" id="sheet-panel">
+          <div class="sheet-handle"><div class="sheet-handle-bar"></div></div>
+          <div class="sheet-body" id="sheet-body"></div>
+        </div>
+      </div>
+
+      <!-- Modal Overlay (Confirmations) -->
+      <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box">
+          <div class="modal-icon"></div>
+          <div class="modal-title"></div>
+          <div class="modal-text"></div>
+          <div class="modal-actions">
+            <button class="modal-cancel" onclick="closeModal()">Cancel</button>
+            <button class="modal-confirm" onclick="confirmModal()">Confirm</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toast Container -->
+      <div class="toast-container" id="toast-container"></div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
